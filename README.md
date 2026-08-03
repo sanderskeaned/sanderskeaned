@@ -1,3 +1,11 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+  <img alt="Sanders Keane Dylan — agentic systems and applied machine learning" src="assets/header-light.svg" width="100%">
+</picture>
+
+<br>
+
 <div align="center">
   <a href="mailto:sanderskeanedylan@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://www.linkedin.com/in/sanderskeaned"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -142,9 +150,5 @@ Open to **AI / agentic engineering internships and entry-level roles** — Jakar
 ![](https://streak-stats.demolab.com/?user=sanderskeaned&theme=dark&hide_border=false)<br/>
 
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=sanderskeaned&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
----
-
-[![](https://komarev.com/ghpvc/?username=sanderskeaned&icon=0&color=0)](https://visitcount.itsvg.in)
 
 </div>
