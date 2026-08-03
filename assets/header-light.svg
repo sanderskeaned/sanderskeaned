@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 240" width="1000" height="240" role="img" aria-label="Sanders Keane Dylan — agentic systems and applied machine learning">
+  <g>
+    <path id="r0" d="M 799 26 C 843 26, 869 116, 913 116" fill="none" stroke="#64748B" stroke-width="1" opacity="0.34"/>
+    <path id="r1" d="M 799 56 C 843 56, 869 116, 913 116" fill="none" stroke="#64748B" stroke-width="1" opacity="0.34"/>
+    <path id="r2" d="M 799 86 C 843 86, 869 116, 913 116" fill="none" stroke="#64748B" stroke-width="1" opacity="0.34"/>
+    <path id="r3" d="M 799 116 C 843 116, 869 116, 913 116" fill="none" stroke="#64748B" stroke-width="1" opacity="0.34"/>
+    <path id="r4" d="M 799 146 C 843 146, 869 116, 913 116" fill="none" stroke="#64748B" stroke-width="1" opacity="0.34"/>
+    <path id="r5" d="M 799 176 C 843 176, 869 116, 913 116" fill="none" stroke="#64748B" stroke-width="1" opacity="0.34"/>
+    <path id="r6" d="M 799 206 C 843 206, 869 116, 913 116" fill="none" stroke="#64748B" stroke-width="1" opacity="0.34"/>
+    <path id="f0" d="M 672 116 C 724 116, 729 26, 785 26" fill="none" stroke="#2563EB" stroke-width="1.15" opacity="0.5"/>
+    <path id="f1" d="M 672 116 C 724 116, 729 56, 785 56" fill="none" stroke="#2563EB" stroke-width="1.15" opacity="0.5"/>
+    <path id="f2" d="M 672 116 C 724 116, 729 86, 785 86" fill="none" stroke="#2563EB" stroke-width="1.15" opacity="0.5"/>
+    <path id="f3" d="M 672 116 C 724 116, 729 116, 785 116" fill="none" stroke="#2563EB" stroke-width="1.15" opacity="0.5"/>
+    <path id="f4" d="M 672 116 C 724 116, 729 146, 785 146" fill="none" stroke="#2563EB" stroke-width="1.15" opacity="0.5"/>
+    <path id="f5" d="M 672 116 C 724 116, 729 176, 785 176" fill="none" stroke="#2563EB" stroke-width="1.15" opacity="0.5"/>
+    <path id="f6" d="M 672 116 C 724 116, 729 206, 785 206" fill="none" stroke="#2563EB" stroke-width="1.15" opacity="0.5"/>
+    <circle cx="792" cy="26" r="7" fill="none" stroke="#2563EB" stroke-width="1.5"/>
+    <circle cx="792" cy="56" r="7" fill="none" stroke="#2563EB" stroke-width="1.5"/>
+    <circle cx="792" cy="86" r="7" fill="none" stroke="#2563EB" stroke-width="1.5"/>
+    <circle cx="792" cy="116" r="7" fill="none" stroke="#2563EB" stroke-width="1.5"/>
+    <circle cx="792" cy="146" r="7" fill="none" stroke="#2563EB" stroke-width="1.5"/>
+    <circle cx="792" cy="176" r="7" fill="none" stroke="#2563EB" stroke-width="1.5"/>
+    <circle cx="792" cy="206" r="7" fill="none" stroke="#2563EB" stroke-width="1.5"/>
+    <circle cx="648" cy="116" r="24" fill="none" stroke="#2563EB" stroke-width="2"/>
+    <circle cx="648" cy="116" r="6" fill="#2563EB"><animate attributeName="r" dur="4.2s" repeatCount="indefinite" values="6;7.5;6;6" keyTimes="0;0.06;0.16;1"/></circle>
+    <circle cx="928" cy="116" r="15" fill="none" stroke="#0F172A" stroke-width="1.8"><animate attributeName="stroke-width" dur="4.2s" repeatCount="indefinite" values="1.8;1.8;3.2;1.8" keyTimes="0;0.80;0.88;1"/></circle>
+    <path d="M 922 116 l 4 4 l 8 -8" fill="none" stroke="#0F172A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle r="3.2" fill="#2563EB" opacity="0">
+      <animateMotion dur="4.2s" begin="0.0s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.40;1"><mpath href="#f0"/></animateMotion>
+      <animate attributeName="opacity" dur="4.2s" begin="0.0s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.06;0.36;0.41;1"/>
+    </circle>
+    <circle r="2.6" fill="#0EA5E9" opacity="0">
+      <animateMotion dur="4.2s" begin="0.0s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.44;0.84;1"><mpath href="#r0"/></animateMotion>
+      <animate attributeName="opacity" dur="4.2s" begin="0.0s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.46;0.52;0.80;0.85"/>
+    </circle>
+    <circle r="3.2" fill="#2563EB" opacity="0">
+      <animateMotion dur="4.2s" begin="0.055s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.40;1"><mpath href="#f1"/></animateMotion>
+      <animate attributeName="opacity" dur="4.2s" begin="0.055s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.06;0.36;0.41;1"/>
+    </circle>
+    <circle r="2.6" fill="#0EA5E9" opacity="0">
+      <animateMotion dur="4.2s" begin="0.055s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.44;0.84;1"><mpath href="#r1"/></animateMotion>
+      <animate attributeName="opacity" dur="4.2s" begin="0.055s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.46;0.52;0.80;0.85"/>
+    </circle>
+    <circle r="3.2" fill="#2563EB" opacity="0">
+      <animateMotion dur="4.2s" begin="0.11s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.40;1"><mpath href="#f2"/></animateMotion>
+      <animate attributeName="opacity" dur="4.2s" begin="0.11s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.06;0.36;0.41;1"/>
+    </circle>
+    <circle r="2.6" fill="#0EA5E9" opacity="0">
+      <animateMotion dur="4.2s" begin="0.11s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.44;0.84;1"><mpath href="#r2"/></animateMotion>
+      <animate attributeName="opacity" dur="4.2s" begin="0.11s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.46;0.52;0.80;0.85"/>
+    </circle>
+    <circle r="3.2" fill="#2563EB" opacity="0">
+      <animateMotion dur="4.2s" begin="0.165s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.40;1"><mpath href="#f3"/></animateMotion>
+      <animate attributeName="opacity" dur="4.2s" begin="0.165s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.06;0.36;0.41;1"/>
+    </circle>
+    <circle r="2.6" fill="#0EA5E9" opacity="0">
+      <animateMotion dur="4.2s" begin="0.165s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.44;0.84;1"><mpath href="#r3"/></animateMotion>
+      <animate attributeName="opacity" dur="4.2s" begin="0.165s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.46;0.52;0.80;0.85"/>
+    </circle>
+    <circle r="3.2" fill="#2563EB" opacity="0">
+      <animateMotion dur="4.2s" begin="0.22s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.40;1"><mpath href="#f4"/></animateMotion>
+      <animate attributeName="opacity" dur="4.2s" begin="0.22s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.06;0.36;0.41;1"/>
+    </circle>
+    <circle r="2.6" fill="#0EA5E9" opacity="0">
+      <animateMotion dur="4.2s" begin="0.22s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.44;0.84;1"><mpath href="#r4"/></animateMotion>
+      <animate attributeName="opacity" dur="4.2s" begin="0.22s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.46;0.52;0.80;0.85"/>
+    </circle>
+    <circle r="3.2" fill="#2563EB" opacity="0">
+      <animateMotion dur="4.2s" begin="0.275s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.40;1"><mpath href="#f5"/></animateMotion>
+      <animate attributeName="opacity" dur="4.2s" begin="0.275s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.06;0.36;0.41;1"/>
+    </circle>
+    <circle r="2.6" fill="#0EA5E9" opacity="0">
+      <animateMotion dur="4.2s" begin="0.275s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.44;0.84;1"><mpath href="#r5"/></animateMotion>
+      <animate attributeName="opacity" dur="4.2s" begin="0.275s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.46;0.52;0.80;0.85"/>
+    </circle>
+    <circle r="3.2" fill="#2563EB" opacity="0">
+      <animateMotion dur="4.2s" begin="0.33s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.40;1"><mpath href="#f6"/></animateMotion>
+      <animate attributeName="opacity" dur="4.2s" begin="0.33s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.06;0.36;0.41;1"/>
+    </circle>
+    <circle r="2.6" fill="#0EA5E9" opacity="0">
+      <animateMotion dur="4.2s" begin="0.33s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.44;0.84;1"><mpath href="#r6"/></animateMotion>
+      <animate attributeName="opacity" dur="4.2s" begin="0.33s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.46;0.52;0.80;0.85"/>
+    </circle>
+  </g>
+  <text x="62" y="96" font-family="ui-sans-serif,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-size="40" font-weight="700" fill="#0F172A" letter-spacing="-0.6">Sanders Keane Dylan</text>
+  <text x="62" y="130" font-family="ui-sans-serif,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-size="17" font-weight="500" fill="#2563EB" letter-spacing="0.2">Agentic systems &#183; Applied machine learning</text>
+  <text x="62" y="164" font-family="ui-sans-serif,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-size="14" fill="#64748B">Multi-agent orchestration &#183; LLM applications &#183; ML that reaches production</text>
+  <line x1="62" y1="188" x2="150" y2="188" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="62" y="214" font-family="ui-sans-serif,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-size="12.5" fill="#94A3B8" letter-spacing="0.7">JAKARTA, INDONESIA</text>
+</svg>

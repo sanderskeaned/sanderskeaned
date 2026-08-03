@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 240" width="1000" height="240" role="img" aria-label="Sanders Keane Dylan — agentic systems and applied machine learning">
+  <g>
+    <path id="r0" d="M 799 26 C 843 26, 869 116, 913 116" fill="none" stroke="#8B949E" stroke-width="1" opacity="0.34"/>
+    <path id="r1" d="M 799 56 C 843 56, 869 116, 913 116" fill="none" stroke="#8B949E" stroke-width="1" opacity="0.34"/>
+    <path id="r2" d="M 799 86 C 843 86, 869 116, 913 116" fill="none" stroke="#8B949E" stroke-width="1" opacity="0.34"/>
+    <path id="r3" d="M 799 116 C 843 116, 869 116, 913 116" fill="none" stroke="#8B949E" stroke-width="1" opacity="0.34"/>
+    <path id="r4" d="M 799 146 C 843 146, 869 116, 913 116" fill="none" stroke="#8B949E" stroke-width="1" opacity="0.34"/>
+    <path id="r5" d="M 799 176 C 843 176, 869 116, 913 116" fill="none" stroke="#8B949E" stroke-width="1" opacity="0.34"/>
+    <path id="r6" d="M 799 206 C 843 206, 869 116, 913 116" fill="none" stroke="#8B949E" stroke-width="1" opacity="0.34"/>
+    <path id="f0" d="M 672 116 C 724 116, 729 26, 785 26" fill="none" stroke="#58A6FF" stroke-width="1.15" opacity="0.5"/>
+    <path id="f1" d="M 672 116 C 724 116, 729 56, 785 56" fill="none" stroke="#58A6FF" stroke-width="1.15" opacity="0.5"/>
+    <path id="f2" d="M 672 116 C 724 116, 729 86, 785 86" fill="none" stroke="#58A6FF" stroke-width="1.15" opacity="0.5"/>
+    <path id="f3" d="M 672 116 C 724 116, 729 116, 785 116" fill="none" stroke="#58A6FF" stroke-width="1.15" opacity="0.5"/>
+    <path id="f4" d="M 672 116 C 724 116, 729 146, 785 146" fill="none" stroke="#58A6FF" stroke-width="1.15" opacity="0.5"/>
+    <path id="f5" d="M 672 116 C 724 116, 729 176, 785 176" fill="none" stroke="#58A6FF" stroke-width="1.15" opacity="0.5"/>
+    <path id="f6" d="M 672 116 C 724 116, 729 206, 785 206" fill="none" stroke="#58A6FF" stroke-width="1.15" opacity="0.5"/>
+    <circle cx="792" cy="26" r="7" fill="none" stroke="#58A6FF" stroke-width="1.5"/>
+    <circle cx="792" cy="56" r="7" fill="none" stroke="#58A6FF" stroke-width="1.5"/>
+    <circle cx="792" cy="86" r="7" fill="none" stroke="#58A6FF" stroke-width="1.5"/>
+    <circle cx="792" cy="116" r="7" fill="none" stroke="#58A6FF" stroke-width="1.5"/>
+    <circle cx="792" cy="146" r="7" fill="none" stroke="#58A6FF" stroke-width="1.5"/>
+    <circle cx="792" cy="176" r="7" fill="none" stroke="#58A6FF" stroke-width="1.5"/>
+    <circle cx="792" cy="206" r="7" fill="none" stroke="#58A6FF" stroke-width="1.5"/>
+    <circle cx="648" cy="116" r="24" fill="none" stroke="#58A6FF" stroke-width="2"/>
+    <circle cx="648" cy="116" r="6" fill="#58A6FF"></circle>
+    <circle cx="928" cy="116" r="15" fill="none" stroke="#E6EDF3" stroke-width="1.8"></circle>
+    <path d="M 922 116 l 4 4 l 8 -8" fill="none" stroke="#E6EDF3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    
+  </g>
+  <text x="62" y="96" font-family="ui-sans-serif,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-size="40" font-weight="700" fill="#E6EDF3" letter-spacing="-0.6">Sanders Keane Dylan</text>
+  <text x="62" y="130" font-family="ui-sans-serif,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-size="17" font-weight="500" fill="#58A6FF" letter-spacing="0.2">Agentic systems &#183; Applied machine learning</text>
+  <text x="62" y="164" font-family="ui-sans-serif,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-size="14" fill="#8B949E">Multi-agent orchestration &#183; LLM applications &#183; ML that reaches production</text>
+  <line x1="62" y1="188" x2="150" y2="188" stroke="#58A6FF" stroke-width="2.5"/>
+  <text x="62" y="214" font-family="ui-sans-serif,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-size="12.5" fill="#6E7681" letter-spacing="0.7">JAKARTA, INDONESIA</text>
+</svg>
